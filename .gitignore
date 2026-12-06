@@ -7,3 +7,6 @@ venv/
 .DS_Store
 
 input.txt
+
+#boiler plate/script to create a folder for a new day
+new_day.py
